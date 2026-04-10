@@ -64,6 +64,7 @@ async def quiz(ctx):
         await ctx.send('Voce acertou!!!')
     else:
         await ctx.send('Voce errou...')
+    await ctx.send('Todos os materiais citados podem ser reciclados.')
     await ctx.send('Fim do quiz')
 
 
@@ -74,4 +75,4 @@ async def on_message(message):
     
     await bot.process_commands(message)
 
-bot.run("Coloque o token do seu bot aqui")
+bot.run("T")
